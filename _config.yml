@@ -1,0 +1,6 @@
+title: Mio Weng Kei — data science portfolio
+description: Data science portfolio of Mio Weng Kei, Master's student at the University of Macau. City-scale bike-share analysis, demand forecasting, and reproducible pipelines.
+author: MIO WENG KEI
+markdown: kramdown
+exclude:
+  - README.md
